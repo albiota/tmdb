@@ -1,0 +1,258 @@
+{
+	"id": "tmdb-addon",
+	"version": "3.1.7",
+	"favicon": "https://tmdb.elfhosted.com/favicon.png",
+	"logo": "https://tmdb.elfhosted.com/logo.png",
+	"background": "https://tmdb.elfhosted.com/background.png",
+	"name": "The Movie Database Addon",
+	"description": "Stremio addon that provides rich metadata for movies and TV shows from TMDB, featuring customizable catalogs, multi-language support, favorites lists, watchlist, ratings, and IMDb integration. Current settings: Language: it-IT | TMDB Account: Connected | Trakt Integration: Not Connected | MDBList Integration: Connected | IMDb Integration: Disabled | RPDB Integration: Enabled | Search: Enabled | Active Catalogs: 10",
+	"resources": [
+		"catalog",
+		"meta"
+	],
+	"types": [
+		"movie",
+		"series"
+	],
+	"idPrefixes": [
+		"tmdb:"
+	],
+	"stremioAddonsConfig": {
+		"issuer": "https://stremio-addons.net",
+		"signature": "eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2In0..DTiTHmYyIbuTMPJB35cqsw.S2C6xuCL9OoHJbtX97v-2w3IM4iFqr2Qy4xRRlvyzIY2fZAcwmm6JUMdsc2LSTigIPQeGPomaqX53ECt23cJKuH-IKs4hHLH4sLYRZNL_VC0YefQNrWjMRZ75Yz-bVx3.DJZBtIb1bOCq6Z62AMUGvw"
+	},
+	"behaviorHints": {
+		"configurable": true,
+		"configurationRequired": false
+	},
+	"catalogs": [
+		{
+			"id": "mdblist.132519.series",
+			"type": "movie",
+			"name": "DC Movies Complete",
+			"pageSize": 20,
+			"extra": [
+				{
+					"name": "genre",
+					"options": [
+						"Action",
+						"Adventure",
+						"Comedy",
+						"Crime",
+						"Drama",
+						"Fantasy",
+						"Musical",
+						"Mystery",
+						"Sci-fi",
+						"Science-fiction",
+						"Superhero",
+						"Thriller"
+					],
+					"isRequired": false
+				},
+				{
+					"name": "skip"
+				}
+			]
+		},
+		{
+			"id": "mdblist.132520.series",
+			"type": "movie",
+			"name": "Marvel Movies Complete",
+			"pageSize": 20,
+			"extra": [
+				{
+					"name": "genre",
+					"options": [
+						"Action",
+						"Adventure",
+						"Animation",
+						"Comedy",
+						"Crime",
+						"Drama",
+						"Fantasy",
+						"Horror",
+						"Sci-fi",
+						"Science-fiction",
+						"Superhero",
+						"Thriller"
+					],
+					"isRequired": false
+				},
+				{
+					"name": "skip"
+				}
+			]
+		},
+		{
+			"id": "mdblist.132525.series",
+			"type": "movie",
+			"name": "Studio Ghibli Complete",
+			"pageSize": 20,
+			"extra": [
+				{
+					"name": "genre",
+					"options": [
+						"Adventure",
+						"Animation",
+						"Anime",
+						"Anime-historical",
+						"Anime-isekai",
+						"Anime-josei",
+						"Anime-military",
+						"Anime-psychological",
+						"Anime-school",
+						"Anime-shoujo",
+						"Anime-supernatural",
+						"Biography",
+						"Comedy",
+						"Drama",
+						"Family",
+						"Fantasy",
+						"History",
+						"Mystery",
+						"Romance",
+						"Tv-movie",
+						"War"
+					],
+					"isRequired": false
+				},
+				{
+					"name": "skip"
+				}
+			]
+		},
+		{
+			"id": "mdblist.132532.series",
+			"type": "series",
+			"name": "Marvel Shows Complete",
+			"pageSize": 20,
+			"extra": [
+				{
+					"name": "genre",
+					"options": [
+						"Action",
+						"Adventure",
+						"Animation",
+						"Comedy",
+						"Crime",
+						"Drama",
+						"Family",
+						"Fantasy",
+						"Kids",
+						"Mystery",
+						"Sci-fi",
+						"Science-fiction",
+						"Short",
+						"Superhero"
+					],
+					"isRequired": false
+				},
+				{
+					"name": "skip"
+				}
+			]
+		},
+		{
+			"id": "mdblist.132540.series",
+			"type": "series",
+			"name": "DC Shows complete",
+			"pageSize": 20,
+			"extra": [
+				{
+					"name": "genre",
+					"options": [
+						"Action",
+						"Adventure",
+						"Comedy",
+						"Crime",
+						"Drama",
+						"Fantasy",
+						"Horror",
+						"Mystery",
+						"Sci-fi",
+						"Science-fiction",
+						"Superhero"
+					],
+					"isRequired": false
+				},
+				{
+					"name": "skip"
+				}
+			]
+		},
+		{
+			"id": "mdblist.132546.series",
+			"type": "series",
+			"name": "Star Wars",
+			"pageSize": 20,
+			"extra": [
+				{
+					"name": "genre",
+					"options": [
+						"Action",
+						"Adventure",
+						"Drama",
+						"Family",
+						"Fantasy",
+						"Mystery",
+						"Sci-fi",
+						"Science-fiction"
+					],
+					"isRequired": false
+				},
+				{
+					"name": "skip"
+				}
+			]
+		},
+		{
+			"id": "tmdb.search",
+			"type": "movie",
+			"name": "Search",
+			"extra": [
+				{
+					"name": "search",
+					"isRequired": true,
+					"options": []
+				}
+			]
+		},
+		{
+			"id": "tmdb.search",
+			"type": "series",
+			"name": "Search",
+			"extra": [
+				{
+					"name": "search",
+					"isRequired": true,
+					"options": []
+				}
+			]
+		},
+		{
+			"id": "tmdb.aisearch",
+			"type": "movie",
+			"name": "AI Search",
+			"extra": [
+				{
+					"name": "search",
+					"isRequired": true,
+					"options": []
+				}
+			]
+		},
+		{
+			"id": "tmdb.aisearch",
+			"type": "series",
+			"name": "AI Search",
+			"extra": [
+				{
+					"name": "search",
+					"isRequired": true,
+					"options": []
+				}
+			]
+		}
+	]
+}
